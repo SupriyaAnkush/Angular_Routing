@@ -1,0 +1,26 @@
+<table class="content-table">
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Price</th>
+      <th>Category</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (product of products; track product.id) {
+      <tr>
+        <td>{{ product.id }}</td>
+        <td>{{ product.title }}</td>
+        <td>{{ product.description }}</td>
+        <td>{{ product.price }}</td>
+        <td>{{ product.category }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
+<div class="action-links">
+  <a class="offers" routerLink="/product-offers">Product Offers</a>
+  <a class="updates" routerLink="/product-updates">Product Updates</a>
+</div>

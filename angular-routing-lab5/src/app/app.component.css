@@ -1,0 +1,38 @@
+.topbar {
+  border-bottom: 1px solid #d6d6d6;
+  background: #fff;
+}
+.nav-inner {
+  width: min(92%, 1100px);
+  min-height: 48px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+}
+.brand-icon {
+  color: #53636d;
+  font-size: 20px;
+}
+nav {
+  display: flex;
+  gap: 22px;
+}
+nav a {
+  color: #555;
+  text-decoration: none;
+  font-size: 13px;
+}
+nav a:hover, nav a.active { color: #0875b9; }
+@media (max-width: 500px) {
+  .nav-inner { width: 96%; }
+  nav { gap: 12px; }
+}
